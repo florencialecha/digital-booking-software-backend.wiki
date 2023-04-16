@@ -1,5 +1,4 @@
 ## 🏛️ Architecture:
-
 <p><img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png" alt="image" style="float:left; margin-right:15px; vertical-align: top;">
 
 <div style="max-width: 70%;">
