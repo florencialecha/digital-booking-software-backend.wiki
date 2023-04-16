@@ -1,6 +1,6 @@
 ## [Home](Home)  ##
 - [Introduction](Introduction)
-- [Methodology: SCRUM](Methodology)
+- [Methodology: SCRUM Kanban with UserStorys](Methodology)
 - [Technical Documentation](Technical-Documentation)
 
 - [Tasks and Responsibilities](Tasks-and-Responsibilities)
