@@ -1,11 +1,11 @@
-For 8 weeks, my 4 squad mates and I immersed ourselves in the adventure of developing an application to book stays completely from scratch.
+🎯 The main purpose of the Integrator Project is to develop a website by combining theoretical knowledge with practical skills acquired during the 1st track. This approach brings students closer to the professional field and helps them better understand their performance in the job market.
 
-What you will find in this wiki is a sample of why each technical decision was made and how we organized ourselves to keep the focus on what was important:
+🤝 Certified Tech Developer is a program co-created by Digital House, Mercado Libre, and Globant, backed by UTEC, aimed at teaching software development in agile, collaborative environments where innovation is the norm. Through +1600 hours of training, we have developed team projects framed in agile methodologies (Scrum with Kanban + User Stories), allowing us to acquire solid Full Stack development skills and create web applications from start to finish.
 
-Keep it simple and functional: mvp always working with constant increments.
-Taking care of the basics: good practices, code readability, clean architectures that make the business logic explicit.
-Easily scalable and maintainable without over-engineering (probably the most difficult challenge).
-Have fun and improve: key to face the challenges we faced.
-In this sense, we achieved a robust hotel booking platform with a focus on creating a user-friendly experience and efficient business management.
+🔄 How does it work?
 
-In addition to this, we achieved a solid and clean backend, following SOLID and Domain Driven Design principles as well as a unified frontend at the style level and consistent at the code level and a continuous integration pipline that made it very easy for us to implement features.
+⏳ The project takes place during the fourth bimester, incorporating all previous subjects as a technical foundation.
+
+🗓️ The duration is 8 weeks divided into four 2-week sprints, each with a specific set of deliverables. The team receives feedback and guidance to optimize the project throughout the process.
+
+[More details](https://github.com/florencialecha/digital-booking-software-backend/files/11243214/Bienvenida.Demo.Proyecto.Integrador.pdf)
