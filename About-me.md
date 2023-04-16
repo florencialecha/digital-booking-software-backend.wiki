@@ -1,4 +1,4 @@
-I am a programmer and an advanced psychology student, known for my curiosity, commitment, and responsibility. I am passionate about developing scalable and replicable solutions to everyday problems, focusing on challenging projects that promote clean code, continuous improvement, and a fun and stimulating team environment.
+I am [Florencia Lecha](https://www.linkedin.com/in/florencialecha/), a programmer and an advanced psychology student, known for my curiosity, commitment, and responsibility. I am passionate about developing scalable and replicable solutions to everyday problems, focusing on challenging projects that promote clean code, continuous improvement, and a fun and stimulating team environment.
 
 My interest in improving how I code, rather than what I code, leads me to explore and apply SOLID principles and other software design best practices. I am excited about the challenge of maintaining and refactoring complex applications, focusing on architectures like Hexagonal.
 
