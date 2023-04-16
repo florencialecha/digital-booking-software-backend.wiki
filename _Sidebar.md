@@ -1,2 +1,2 @@
 ## [Home](Home)  ##
-* [About Me](About me)
+- [About me](about me)
