@@ -1,11 +1,9 @@
-🎯 The main purpose of the Integrator Project is to develop a website by combining theoretical knowledge with practical skills acquired during the 1st track. This approach brings students closer to the professional field and helps them better understand their performance in the job market.
+💼 I developed this application as part of my journey to becoming a certified Full Stack Developer, showcasing my ability to design, implement, and deploy a complete web application, reflecting the high-quality education and training I have received throughout the course.
 
-🤝 Certified Tech Developer is a program co-created by Digital House, Mercado Libre, and Globant, backed by UTEC, aimed at teaching software development in agile, collaborative environments where innovation is the norm. Through +1600 hours of training, we have developed team projects framed in agile methodologies (Scrum with Kanban + User Stories), allowing us to acquire solid Full Stack development skills and create web applications from start to finish.
+🎓 The main purpose of the Integrator Project is to develop a website that combines theoretical knowledge with practical skills learned during the 1st track of the Certified Tech Developer program. This educational context brings me closer to the professional environment and helps me better understand my performance in the job market.
 
-🔄 How does it work?
+🤝 Co-created by Digital House, Mercado Libre, and Globant, and backed by UTEC, this program focuses on agile, collaborative software development environments where innovation is the norm.
 
-⏳ The project takes place during the fourth bimester, incorporating all previous subjects as a technical foundation.
-
-🗓️ The duration is 8 weeks divided into four 2-week sprints, each with a specific set of deliverables. The team receives feedback and guidance to optimize the project throughout the process.
+🚀 Through over 1,600 hours of training, I have developed solid Full Stack development skills by working on team projects framed within agile methodologies (Scrum with Kanban + User Stories).
 
 [More details](https://github.com/florencialecha/digital-booking-software-backend/files/11243214/Bienvenida.Demo.Proyecto.Integrador.pdf)
