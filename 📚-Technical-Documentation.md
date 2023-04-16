@@ -15,33 +15,34 @@ The REST API's endpoints, HTTP methods, and available resources are documented, 
       * GET /product/byCategory/{categoryId}
       * GET /product/random
 
-    ### 🔐 Authentication (Permit all):
+   ### 🔐 Authentication (Permit all):
       * POST /auth/register
       * POST /auth/login
 
-    ### 📅 Reservations (User Role):
+   ### 📅 Reservations (User Role):
       * POST /reserve
       * GET /reserve/byUserId
 
-    ### 🏨 Product Management (Host Role):
+   ### 🏨 Product Management (Host Role):
       * GET /product
       * GET /product/{id}
       * POST /product
       * PUT /product
       * GET /reserve/byProductId/{idProduct}
 
-    ### 🎚️ Features Management (Admin Rol):
+   ### 🎚️ Features Management (Admin Rol):
       * GET /feature
       * POST /feature
 
-    ### 📁 Categories Management (Admin Rol):
+   ### 📁 Categories Management (Admin Rol):
       * GET /category
       * GET /category/{id}
       * POST /category
       * PUT /category
       * DELETE /category/{id}
 
-    ### 🌎 Locations Management (Admin Rol):
+   
+  ### 🌎 Locations Management (Admin Rol):
       * GET /country
       * POST /country
 
