@@ -1,1 +1,0 @@
-Reflections on lessons learned and their application in future projects are provided, along with the identification of improvement areas and how to address them.
