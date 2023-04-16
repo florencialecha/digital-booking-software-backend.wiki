@@ -1,6 +1,6 @@
 ## [Home](Home)  ##
 - [Introduction](Introduction)
-- [Methodology: SCRUM Kanban with UserStorys](https://github.com/florencialecha/digital-booking-software-backend/wiki/Methodology:-SCRUM---Kanban-with-UserStorys)
+- [Methodology SCRUM + Kanban with UserStorys](https://github.com/florencialecha/digital-booking-software-backend/wiki/Methodology:-SCRUM---Kanban-with-UserStorys)
 - [Technical Documentation](Technical-Documentation)
 
 - [Tasks and Responsibilities](Tasks-and-Responsibilities)
