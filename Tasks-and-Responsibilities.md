@@ -1,0 +1,1 @@
+The tasks and responsibilities during the project are outlined, including UML modeling, database connections, data access layer design, Hibernate and Spring Data usage, REST API creation, and more. The challenges faced and their solutions are also described.
