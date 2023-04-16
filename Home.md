@@ -1,4 +1,4 @@
-# Project Overview
+## Project Overview
 For 8 weeks, my 4 squad mates and I immersed ourselves in the adventure of developing an application to book stays completely from scratch.
 
 What you will find in this wiki is a sample of why each technical decision was made and how we organized ourselves to keep the focus on what was important:
@@ -17,7 +17,7 @@ Both the backend software you find in the repository and this wiki, have been cr
 I am motivated to improve how I program beyond what I program, so I look for being part of dynamic and challenging teams that value enjoyment, learning and continuous improvement together. 
 
 ### Stack
-Back-End: Java 17 + Spring Boot 3.0 + Maven + Spring Security 6.0 + JUnit + Hibernate + SQL
-Front-End (general notions): HTML + CSS + CSS + JavaScript + React + Material UI + Jest 
-Others: Bash + Git + GitHub/Gitlab + Notion + Trello + Slack + English (basic communications)
+* **Back-End:** Java 17 + Spring Boot 3.0 + Maven + Spring Security 6.0 + JUnit + Hibernate + SQL
+* **Front-End:** HTML + CSS + CSS + JavaScript + React + Material UI + Jest 
+* **Others:** Bash + Git + GitHub/Gitlab + AWS + Piplines CI/CD + Docker + Notion + Trello + Slack + English (basic communications)
 
