@@ -1,16 +1,16 @@
 ## 📚 Table of Contents:
-- [🏛️ Architecture](#🏛️architecture)
-- [🔗 Data Modeling](#🔗data-modeling)
-- [🌐 REST API](#🌐-rest-api)
+- [🏛️ Architecture](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#%EF%B8%8F-architecture)
+- [🔗 Data Modeling](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-data-modeling)
+- [🌐 REST API](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-rest-api)
   - [General Functionality](#general-functionality)
-    - [🔍 Search Products (Permit all)](#search-products-permit-all)
-    - [🔐 Authentication (Permit all)](#authentication-permit-all)
-    - [📅 Reservations (User Role)](#reservations-user-role)
-    - [🏨 Product Management (Host Role)](#product-management-host-role)
-    - [🎚️ Features Management (Admin Role)](#features-management-admin-role)
-    - [📁 Categories Management (Admin Role)](#categories-management-admin-role)
-    - [🌎 Locations Management (Admin Role)](#locations-management-admin-role)
-- [🔒 Authentication and Security](#authentication-and-security)
+    - [🔍 Search Products (Permit all)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-search-products-permit-all)
+    - [🔐 Authentication (Permit all)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-authentication-permit-all)
+    - [📅 Reservations (User Role)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-reservations-user-role)
+    - [🏨 Product Management (Host Role)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-product-management-host-role)
+    - [🎚️ Features Management (Admin Role)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#%EF%B8%8F-features-management-admin-rol)
+    - [📁 Categories Management (Admin Role)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-categories-management-admin-rol)
+    - [🌎 Locations Management (Admin Role)](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-locations-management-admin-rol)
+- [🔒 Authentication and Security](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-authentication-and-security)
 
 
 ## 🏛️ Architecture:
