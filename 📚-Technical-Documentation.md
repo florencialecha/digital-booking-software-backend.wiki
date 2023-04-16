@@ -7,13 +7,13 @@ Data modeling and entity relationships are thoroughly explained, including UML d
 ## 🌐 REST API:
 The REST API's endpoints, HTTP methods, and available resources are documented, offering insights into the project's functionality. These endpoints enable the frontend to seamlessly interact with the backend, allowing users to search for hotels, book reservations, and manage their bookings.
 
-* ### General Functionality:
+  ### General Functionality:
 
 * ### 🔍 Search Products (Permit all):
-* * GET /product/byCityAndDates/{cityName}/{checkIn}/{checkOut}
-* * GET /product/byCity/{cityName}
-* * GET /product/byCategory/{categoryId}
-* * GET /product/random
+  * GET /product/byCityAndDates/{cityName}/{checkIn}/{checkOut}
+  * GET /product/byCity/{cityName}
+  * GET /product/byCategory/{categoryId}
+  * GET /product/random
 
 * ### 🔐 Authentication (Permit all):
 * * POST /auth/register
