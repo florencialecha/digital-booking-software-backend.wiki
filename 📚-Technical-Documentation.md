@@ -1,3 +1,18 @@
+## 📚 Table of Contents:
+- [🏛️ Architecture](#architecture)
+- [🔗 Data Modeling](#data-modeling)
+- [🌐 REST API](#rest-api)
+  - [General Functionality](#general-functionality)
+    - [🔍 Search Products (Permit all)](#search-products-permit-all)
+    - [🔐 Authentication (Permit all)](#authentication-permit-all)
+    - [📅 Reservations (User Role)](#reservations-user-role)
+    - [🏨 Product Management (Host Role)](#product-management-host-role)
+    - [🎚️ Features Management (Admin Role)](#features-management-admin-role)
+    - [📁 Categories Management (Admin Role)](#categories-management-admin-role)
+    - [🌎 Locations Management (Admin Role)](#locations-management-admin-role)
+- [🔒 Authentication and Security](#authentication-and-security)
+
+
 ## 🏛️ Architecture:
 
 <p>
