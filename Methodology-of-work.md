@@ -1,3 +1,19 @@
+🏁 The development of the Integrator Project was carried out in 4 sprints with increments every 2 weeks, following Scrum ceremonies such as:
+
+* Sprint Kickoff
+* Planning
+* Daily Standups
+* Weekly Syncs
+* Sprint Review
+* Retrospective
+
+🎯 We used Scrum with Kanban, utilizing GitLab for issue tracking and task management. This allowed for efficient task assignment and role distribution within the team.
+
+📚 Development was driven by epics and user stories, ensuring that features were built in alignment with the project's goals and objectives.
+
+🔄 Version control was managed using GitLab, allowing us to effectively track changes and collaborate on the project throughout the development process.
+
+### 🚀 Sprint requirements
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1001a6f3-7fff-28de-8c9a-3fc4af8b0774">
@@ -12,5 +28,3 @@ Sprint | Issue | Description
 </b><!--EndFragment-->
 </body>
 </html>
-
-![image](https://user-images.githubusercontent.com/106263642/232338658-670eb4d0-791d-494e-8009-e642859507f8.png)
