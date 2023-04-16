@@ -1,1 +1,0 @@
-The final project results are presented, highlighting the implemented solutions and their alignment with the objectives. Personal achievements and the project's contribution to professional growth are also discussed.
