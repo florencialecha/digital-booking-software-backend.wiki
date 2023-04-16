@@ -9,7 +9,7 @@ The REST API's endpoints, HTTP methods, and available resources are documented, 
 
   ### General Functionality:
 
-    ### 🔍 Search Products (Permit all):
+   ### 🔍 Search Products (Permit all):
       * GET /product/byCityAndDates/{cityName}/{checkIn}/{checkOut}
       * GET /product/byCity/{cityName}
       * GET /product/byCategory/{categoryId}
