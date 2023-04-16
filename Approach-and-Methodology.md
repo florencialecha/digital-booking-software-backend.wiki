@@ -1,1 +1,0 @@
-The project follows the MVC, DDD, and Scrum methodologies, incorporating Kanban and User Stories for agile development. These methodologies contribute to the project's success, enabling greater flexibility and adaptability.
