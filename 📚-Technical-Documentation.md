@@ -1,5 +1,5 @@
 ## 🏛️ Architecture:
-<p><img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png" alt="image" style="float:left; margin-right:15px; vertical-align: top;">
+<p><img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png" style="float:left; margin-right:15px; vertical-align: top;">
 
 <div style="max-width: 70%;">
 When it comes to capturing real-world information in our systems, there are generally two approaches:
@@ -17,6 +17,7 @@ To develop our software, our client requested the implementation of the Model-Vi
 🔝 As such, we developed our persistence layer based on the domain model and then implemented it in the database using the Top-Down or CodeFirst approach. We organized our application in a distributed structure that separates the entry points of the application from each Bounded Context, which contains its corresponding modules and layers.
 
 </div>
+</p>
 
 ![image](https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png)
 
