@@ -1,5 +1,4 @@
 ## 🏛️ Architecture:
-<div>
 ![Folder structure](https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png)
 <p>
 When it comes to capturing real-world information in our systems, there are generally two approaches:
@@ -16,7 +15,6 @@ To develop our software, our client requested the implementation of the Model-Vi
 
 🔝 As such, we developed our persistence layer based on the domain model and then implemented it in the database using the Top-Down or CodeFirst approach. We organized our application in a distributed structure that separates the entry points of the application from each Bounded Context, which contains its corresponding modules and layers.
 </p>
-</div>
 
 ## 🔗 Data Modeling:
 Data modeling and entity relationships are thoroughly explained, including UML diagrams when necessary, to provide a clear understanding of the data structure. The data model is designed to efficiently store and manage reservation data, hotel information, and user details.
