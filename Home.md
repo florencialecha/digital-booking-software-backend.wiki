@@ -1,6 +1,6 @@
 📚 For 8️⃣ weeks, my 4️⃣ teammates and I immersed ourselves in the adventure 🚀 of developing our first application from start 🏁 to finish, completely from scratch.
 
-👥** Squad:**
+👥**Squad:**
 * **Damian Dell'Acqua -** Front-End Developer 💻
 * **Rocky Montero - **Front-End Developer 💻
 * **Manuel Godoy -** Testing 🧪
