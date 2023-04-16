@@ -1,9 +1,8 @@
 ## 🏛️ Architecture:
 <div>
 
-<img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png" style="float:left; vertical-align: top;"/>
-
-<div>
+<img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png"/>
+<p>
 When it comes to capturing real-world information in our systems, there are generally two approaches:
 
 📊 The data model, which consists of a set of related tables prioritizing structure and relationships between entities over business rules.
@@ -17,7 +16,7 @@ To develop our software, our client requested the implementation of the Model-Vi
 💡 One advantage of DDD is that it allows us to build models that accurately reflect the business rules of the domain, making our software more efficient and effective in problem-solving. Additionally, DDD helps us simplify system complexity and improve its scalability.
 
 🔝 As such, we developed our persistence layer based on the domain model and then implemented it in the database using the Top-Down or CodeFirst approach. We organized our application in a distributed structure that separates the entry points of the application from each Bounded Context, which contains its corresponding modules and layers.
-</div>
+</p>
 </div>
 
 ## 🔗 Data Modeling:
