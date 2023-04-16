@@ -1,6 +1,10 @@
-Both the backend software you find in the repository and this wiki, have been created by me, Florencia, backend developer and Psychology student, passionate about creating functional solutions, easy to maintain, modify and scale. 
+I am a programmer and an advanced psychology student, known for my curiosity, commitment, and responsibility. I am passionate about developing scalable and replicable solutions to everyday problems, focusing on challenging projects that promote clean code, continuous improvement, and a fun and stimulating team environment.
 
-I am motivated to improve how I program beyond what I program, so I look for being part of dynamic and challenging teams that value enjoyment, learning and continuous improvement together. 
+My interest in improving how I code, rather than what I code, leads me to explore and apply SOLID principles and other software design best practices. I am excited about the challenge of maintaining and refactoring complex applications, focusing on architectures like Hexagonal.
+
+Starting my career without programming knowledge, I initially felt intimidated by the console. However, as I progressed, I found unexpected enjoyment and relaxation in technology, feeling comfortable in this space.
+
+During the project, I served as a backend developer, designing the backend software from start to finish, handling tasks such as UML modeling, database connections, data access layer design, using Hibernate and Spring Data, and creating REST APIs with the corresponding Spring Security implementation.
 
 ### Stack
 * **Back-End:** Java 17 + Spring Boot 3.0 + Maven + Spring Security 6.0 + JUnit + Hibernate + SQL
