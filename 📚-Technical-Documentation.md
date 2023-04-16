@@ -18,10 +18,10 @@ To develop our software, our client requested the implementation of the Model-Vi
 🔝 As such, we developed our persistence layer based on the domain model and then implemented it in the database using the Top-Down or CodeFirst approach. We organized our application in a distributed structure that separates the entry points of the application from each Bounded Context, which contains its corresponding modules and layers.
 </p>
 
-![Folder structure](https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png)
-
 ## 🔗 Data Modeling:
 Data modeling and entity relationships are thoroughly explained, including UML diagrams when necessary, to provide a clear understanding of the data structure. The data model is designed to efficiently store and manage reservation data, hotel information, and user details.
+
+![der-digitalbooking](https://user-images.githubusercontent.com/106263642/232343074-2a4ccb9f-d83f-4d74-8768-2d371b80c70d.png)
 
 ## 🌐 REST API:
 The REST API's endpoints, HTTP methods, and available resources are documented, offering insights into the project's functionality. These endpoints enable the frontend to seamlessly interact with the backend, allowing users to search for hotels, book reservations, and manage their bookings.
@@ -66,4 +66,4 @@ The REST API's endpoints, HTTP methods, and available resources are documented, 
       * POST /country
 
 ## 🔒 Authentication and Security:
-Spring Security is utilized to implement authentication and security, ensuring that the application is protected from unauthorized access. User registration, authentication, and authorization are implemented using JSON Web Tokens (JWT) to provide a secure and reliable user experience.
+Spring Security 6.0 is utilized to implement authentication and security, ensuring that the application is protected from unauthorized access. User registration, authentication, and authorization are implemented using JSON Web Tokens (JWT) to provide a secure and reliable user experience.
