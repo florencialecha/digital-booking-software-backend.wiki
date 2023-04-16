@@ -1,14 +1,56 @@
-## Architecture
-The project follows the Model-View-Controller (MVC) and Domain Driven Design (DDD) architectural patterns, facilitating clean and organized code for better scalability and maintainability.
+🏛️ ##Architecture:
+The project follows the Model-View-Controller (MVC) and Domain Driven Design (DDD) architectural patterns, facilitating clean and organized code for better scalability and maintainability. This choice of architecture allowed us to create a robust backend solution for our hotel reservation app.
 
-## Data Modeling
-Data modeling and entity relationships are explained, including UML diagrams when necessary, to provide a clear understanding of the data structure.
+🔗 Data Modeling:
+Data modeling and entity relationships are thoroughly explained, including UML diagrams when necessary, to provide a clear understanding of the data structure. The data model is designed to efficiently store and manage reservation data, hotel information, and user details.
 
-## REST API
-The REST API's endpoints, HTTP methods, and available resources are documented, offering insights into the project's functionality.
+🌐 REST API:
+The REST API's endpoints, HTTP methods, and available resources are documented, offering insights into the project's functionality. These endpoints enable the frontend to seamlessly interact with the backend, allowing users to search for hotels, book reservations, and manage their bookings.
+General Functionality:
 
-## Authentication and Security
-Spring Security is utilized to implement authentication and security, ensuring that the application is protected from unauthorized access.
+🔍 Search Products:
 
-## Testing and Code Quality
-Unit and integration tests are performed to ensure code quality, using various testing tools and approaches.
+GET /product/byCityAndDates/{cityName}/{checkIn}/{checkOut}
+GET /product/byCity/{cityName}
+GET /product/byCategory/{categoryId}
+GET /product/random
+🔐 Authentication:
+
+POST /auth/register
+POST /auth/login
+User Role:
+
+📅 Reservations:
+
+POST /reserve
+GET /reserve/byUserId
+Host Role:
+
+🏨 Products Management:
+
+GET /product
+GET /product/{id}
+POST /product
+PUT /product
+GET /reserve/byProductId/{idProduct}
+🎚️ Features Management:
+
+GET /feature
+POST /feature
+Admin Role:
+
+📁 Categories Management:
+
+GET /category
+GET /category/{id}
+POST /category
+PUT /category
+DELETE /category/{id}
+🌎 Locations Management:
+
+GET /country
+POST /country
+
+
+🔒 Authentication and Security:
+Spring Security is utilized to implement authentication and security, ensuring that the application is protected from unauthorized access. User registration, authentication, and authorization are implemented using JSON Web Tokens (JWT) to provide a secure and reliable user experience.
