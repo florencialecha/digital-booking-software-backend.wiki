@@ -1,5 +1,18 @@
 ## 🏛️ Architecture:
-The project follows the Model-View-Controller (MVC) and Domain Driven Design (DDD) architectural patterns, facilitating clean and organized code for better scalability and maintainability. This choice of architecture allowed us to create a robust backend solution for our hotel reservation app.
+When it comes to capturing real-world information in our systems, there are generally two approaches:
+
+📊 The data model, which consists of a set of related tables prioritizing structure and relationships between entities over business rules.
+
+🌍 The domain model, an abstract representation of the real world (business logic) in objects that captures the essence of business rules and translates them into abstractions, generalizations, and entities rich in behavior.
+
+To develop our software, our client requested the implementation of the Model-View-Controller (MVC) pattern. However, we found it more useful and scalable to take a Domain-Driven Design (DDD) approach.
+
+🤝 This approach aims to understand and model the problem domain clearly and concisely, promoting collaboration between developers and domain experts to create software models that are easy to understand and maintain.
+
+💡 One advantage of DDD is that it allows us to build models that accurately reflect the business rules of the domain, making our software more efficient and effective in problem-solving. Additionally, DDD helps us simplify system complexity and improve its scalability.
+
+🔝 As such, we developed our persistence layer based on the domain model and then implemented it in the database using the Top-Down or CodeFirst approach. We organized our application in a distributed structure that separates the entry points of the application from each Bounded Context, which contains its corresponding modules and layers.
+![image](https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png)
 
 ## 🔗 Data Modeling:
 Data modeling and entity relationships are thoroughly explained, including UML diagrams when necessary, to provide a clear understanding of the data structure. The data model is designed to efficiently store and manage reservation data, hotel information, and user details.
