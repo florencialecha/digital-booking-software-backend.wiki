@@ -1,7 +1,7 @@
 ## 📚 Table of Contents:
-- [🏛️ Architecture](#🏛️-architecture)
-- [🔗 Data Modeling](#🔗-data-modeling)
-- [🌐 REST API](#🌐-rest-api)
+- [🏛️ Architecture](#🏛️ architecture)
+- [🔗 Data Modeling](#🔗 data-modeling)
+- [🌐 REST API](#🌐 rest-api)
   - [General Functionality](#general-functionality)
     - [🔍 Search Products (Permit all)](#search-products-permit-all)
     - [🔐 Authentication (Permit all)](#authentication-permit-all)
