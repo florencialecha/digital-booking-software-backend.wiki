@@ -12,3 +12,5 @@ Sprint | Issue | Description
 </b><!--EndFragment-->
 </body>
 </html>
+
+![image](https://user-images.githubusercontent.com/106263642/232338658-670eb4d0-791d-494e-8009-e642859507f8.png)
