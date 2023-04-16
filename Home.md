@@ -2,7 +2,7 @@
 
 👥**Squad:**
 * **Damian Dell'Acqua -** Front-End Developer 💻
-* **Rocky Montero -**Front-End Developer 💻
+* **Rocky Montero -** Front-End Developer 💻
 * **Manuel Godoy -** Testing 🧪
 * **Ciro Rojas -** Infrastructure 🏗️
 * **Florencia Lecha -** Back-End Developer 🔧
