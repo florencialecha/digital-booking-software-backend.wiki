@@ -1,7 +1,8 @@
-## [Home](Home)  ##
-- [Introduction](Introduction)
-- [Methodology SCRUM + Kanban with UserStorys](https://github.com/florencialecha/digital-booking-software-backend/wiki/Methodology:-SCRUM---Kanban-with-UserStorys)
-- [Technical Documentation](📚-Technical-Documentation)
+## [🏠 Home](https://github.com/florencialecha/digital-booking-software-backend/wiki)  ##
+- [🌟 Introduction](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%8C%9F-Introduction)
+- [🚀 Methodology SCRUM Kanban with User Stories](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%9A%80-Methodology-SCRUM-Kanban-with-User-Stories)
+- [🎯 Tasks and Responsibilities](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%8E%AF-Tasks-and-Responsibilities)
+- [📚 Technical Documentation](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation)
   - [🏛️ Architecture](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#%EF%B8%8F-architecture)
   - [🔗 Data Modeling](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-data-modeling)
   - [🌐 REST API](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-rest-api)
@@ -13,7 +14,6 @@
      - [📁 Categories Management](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-categories-management-admin-rol)
      - [🌎 Locations Management](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-locations-management-admin-rol)
   - [🔒 Authentication and Security](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Technical-Documentation#-authentication-and-security)
-- [Tasks and Responsibilities](Tasks-and-Responsibilities)
-- [Results and Achievements](Results-and-Achievements)
-- [Lessons Learned and Future Improvements](Lessons-Learned-and-Future-Improvements)
-- [About me](About-me)
+- [🏆 Results and Achievements](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%8F%86-Results-and-Achievements)
+- [📚 Lessons Learned and Future Improvements](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%93%9A-Lessons-Learned-and-Future-Improvements)
+- [👋 About Me](https://github.com/florencialecha/digital-booking-software-backend/wiki/%F0%9F%91%8B-About-Me)
