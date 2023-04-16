@@ -1,4 +1,4 @@
-🏛️ ##Architecture:
+## 🏛️ Architecture:
 The project follows the Model-View-Controller (MVC) and Domain Driven Design (DDD) architectural patterns, facilitating clean and organized code for better scalability and maintainability. This choice of architecture allowed us to create a robust backend solution for our hotel reservation app.
 
 🔗 Data Modeling:
