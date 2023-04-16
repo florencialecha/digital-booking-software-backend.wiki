@@ -1,7 +1,6 @@
 ## 🏛️ Architecture:
 <div>
-
-<img src="https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png"/>
+![Folder structure](https://user-images.githubusercontent.com/106263642/232341617-625be4ca-401c-45f5-8705-af382169a200.png)
 <p>
 When it comes to capturing real-world information in our systems, there are generally two approaches:
 
