@@ -1,5 +1,3 @@
-📚 Lessons Learned and Future Improvements
-
 Throughout the project, I faced various challenges and difficulties, gaining valuable insights that can be used to improve future projects:
 
 🛠️ Successful implementation of technologies: I effectively used various technologies and tools to fulfill project requirements, despite facing challenges with the recent release of Spring Security 6.0 and limited documentation.
@@ -8,7 +6,8 @@ Throughout the project, I faced various challenges and difficulties, gaining val
 
 ❗ Challenges faced: Unexpected team member departure, a bug causing the product to be down for four days, and difficulties in setting up a flawless CI/CD pipeline were some challenges encountered.
 
-🔮 Future improvements: To address the identified challenges and further enhance the project, I plan to:
+## 🔮 Future improvements: 
+To address the identified challenges and further enhance the project, I plan to:
 
 * Implement a more robust testing process, including improving unit and integration testing.
 * Refine Bounded Context boundaries for improved maintainability.
